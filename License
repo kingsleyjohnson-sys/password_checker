@@ -1,0 +1,11 @@
+
+---
+
+### 🔧 Step 5 — Create GitHub Repo
+1. Go to [GitHub](https://github.com).  
+2. Click **New Repo** → name it `password_checker`.  
+3. **Do NOT** tick “Initialize with README” (since we already have one).  
+4. Copy the repo URL (it’ll look like `https://github.com/username/password_checker.git`).  
+
+---
+
